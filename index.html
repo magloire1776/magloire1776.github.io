@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Magloire Assogba · Doctorant en management</title>
-<meta name="description" content="Magloire Assogba — doctorant en management à l'Université d'État de Saint-Pétersbourg. Recherche sur les pratiques RH des multinationales africaines et la collaboration humain-IA en contexte interculturel.">
-<meta property="og:title" content="Magloire Assogba · Doctorant en management">
-<meta property="og:description" content="Management international, RH, multinationales africaines, collaboration humain-IA interculturelle.">
+<title>Sèmèvo Magloire Assogba · Doctorant en management</title>
+<meta name="description" content="Sèmèvo Magloire Assogba — doctorant en management à l'Université d'État de Saint-Pétersbourg. Leadership, bien-être au travail, management interculturel et pratiques RH des multinationales africaines.">
+<meta property="og:title" content="Sèmèvo Magloire Assogba · Doctorant en management">
+<meta property="og:description" content="Leadership, bien-être au travail, management interculturel, multinationales africaines.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://magloireassogbatg.xyz/">
 <link rel="canonical" href="https://magloireassogbatg.xyz/">
@@ -62,7 +62,7 @@ header.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--b
   -webkit-mask:linear-gradient(to left,#000 0%,transparent 90%);mask:linear-gradient(to left,#000 0%,transparent 90%)}
 @media (max-width:760px){.kente{width:38vw;opacity:.45}}
 .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:600;margin-bottom:18px}
-.hero h1{font-size:clamp(44px,7vw,84px);max-width:13ch;position:relative}
+.hero h1{font-size:clamp(40px,6.4vw,78px);max-width:15ch;position:relative}
 .hero .lede{font-size:clamp(18px,2.1vw,22px);color:var(--mute);max-width:46ch;position:relative}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;position:relative}
 .btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--paper)}
@@ -114,6 +114,27 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .reveal.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.fi{display:inline-block;width:1.33em;height:1em;vertical-align:-.12em;background:center/cover no-repeat;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.lang{position:relative}
+.lang .flag{display:block;width:40px;height:30px;background-size:cover;border-radius:5px;margin-bottom:12px}
+.sub{font-size:22px;margin:40px 0 18px}
+.sub:first-child{margin-top:0}
+.plain{list-style:none;margin:0;padding:0}
+.plain li{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.plain .yr{flex:0 0 72px;color:var(--acc);font-weight:600;font-size:14px;padding-top:2px}
+.pubs{list-style:none;margin:0;padding:0;counter-reset:p}
+.pubs li{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px 26px;margin-bottom:14px}
+.pubs p{margin:6px 0 10px;font-size:16px}
+.pubs a{font-weight:600;font-size:14px;text-decoration:none}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;max-width:760px;margin:8px auto 0;text-align:left}
+.ct{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;color:var(--ink);text-decoration:none;word-break:break-word}
+a.ct:hover{border-color:var(--acc)}
+.ct small{display:none;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.ct .ic{flex:0 0 40px;height:40px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--acc);font-size:18px}
+.ct .ic.orcid{background:#a6ce39;color:#fff;font:700 14px Inter,sans-serif}
+.fi-fr{background-image:url(flags/fr.svg)}.fi-tg{background-image:url(flags/tg.svg)}.fi-gb{background-image:url(flags/gb.svg)}.fi-ru{background-image:url(flags/ru.svg)}
+.ct small:not([data-l]),html[lang=fr] .ct small[data-l=fr],html[lang=en] .ct small[data-l=en]{display:block}
 </style>
 </head>
 <body>
@@ -124,8 +145,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <nav class="links">
       <a href="#about"><span data-l="fr">À propos</span><span data-l="en">About</span></a>
       <a href="#research"><span data-l="fr">Recherche</span><span data-l="en">Research</span></a>
-      <a href="#projects"><span data-l="fr">Projets</span><span data-l="en">Projects</span></a>
-      <a href="#path"><span data-l="fr">Parcours</span><span data-l="en">Education</span></a>
+      <a href="#publications">Publications</a>
+      <a href="#path"><span data-l="fr">Parcours</span><span data-l="en">Background</span></a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="tog">
@@ -140,17 +161,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="kente" aria-hidden="true"></div>
     <div class="wrap">
       <div class="eyebrow"><span data-l="fr">Doctorant en management · SPbU</span><span data-l="en">PhD candidate in management · SPbU</span></div>
-      <h1>Magloire Assogba</h1>
-      <p class="lede" data-l="fr">J'étudie comment les entreprises africaines deviennent des multinationales matures — et comment l'IA peut aider des équipes de cultures différentes à mieux se comprendre.</p>
-      <p class="lede" data-l="en">I study how African firms grow into mature multinationals — and how AI can help people from different cultures work together better.</p>
+      <h1>Sèmèvo Magloire Assogba</h1>
+      <p class="lede" data-l="fr">J'étudie le leadership, le bien-être au travail et le management interculturel — et comment les entreprises africaines deviennent des multinationales matures.</p>
+      <p class="lede" data-l="en">I study leadership, workplace well-being and cross-cultural management — and how African firms grow into mature multinationals.</p>
       <div class="cta">
         <a class="btn pri" href="#research"><span data-l="fr">Découvrir ma recherche</span><span data-l="en">Explore my research</span> →</a>
-        <a class="btn" href="https://github.com/magloire1776" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn" href="#contact"><span data-l="fr">Me contacter</span><span data-l="en">Get in touch</span></a>
       </div>
       <div class="facts">
         <div>📍 <b><span data-l="fr">Saint-Pétersbourg</span><span data-l="en">Saint Petersburg</span></b>, <span data-l="fr">Russie</span><span data-l="en">Russia</span></div>
-        <div>🌍 <span data-l="fr">Originaire de</span><span data-l="en">From</span> <b>Lomé, Togo</b></div>
-        <div>🗣️ <b>4</b> <span data-l="fr">langues</span><span data-l="en">languages</span></div>
+        <div><span class="fi fi-tg"></span> <span data-l="fr">Citoyenneté</span><span data-l="en">Citizenship</span> <b><span data-l="fr">togolaise</span><span data-l="en">Togolese</span></b></div>
+        <div>🎓 <b><span data-l="fr">Boursier</span><span data-l="en">Scholar</span></b>, <span data-l="fr">gouvernement russe</span><span data-l="en">Russian Government</span></div>
       </div>
     </div>
   </div>
@@ -159,10 +180,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="wrap sh reveal">
       <h2><span class="num">01</span><span data-l="fr">À propos</span><span data-l="en">About</span></h2>
       <div>
-        <p class="big" data-l="fr">Formé d'abord à la comptabilité, au contrôle et à l'audit à Lomé, puis au management international en Russie, je m'intéresse à la rencontre entre l'Afrique, l'international et les personnes qui font vivre les organisations.</p>
-        <p class="big" data-l="en">Trained first in accounting, control and audit in Lomé, then in international management in Russia, I focus on where Africa, global business and the people inside organisations meet.</p>
-        <p data-l="fr">Depuis septembre 2026, je suis doctorant à la <b>Graduate School of Management de l'Université d'État de Saint-Pétersbourg</b>. Mon travail croise la gestion des ressources humaines, les chaînes de valeur mondiales et la communication interculturelle. Mon parcours entre l'Afrique de l'Ouest et la Russie nourrit directement ces questions.</p>
-        <p data-l="en">Since September 2026 I have been a PhD student at <b>St. Petersburg State University's Graduate School of Management</b>. My work brings together human resource management, global value chains and cross-cultural communication — questions my own path between West Africa and Russia brings to life.</p>
+        <p class="big" data-l="fr">Formé d'abord à la comptabilité, au contrôle et à l'audit à Lomé, puis au management international en Russie, je m'intéresse aux personnes qui font vivre les organisations, entre l'Afrique et le reste du monde.</p>
+        <p class="big" data-l="en">Trained first in accounting, control and audit in Lomé, then in international management in Russia, I focus on the people who make organisations work, between Africa and the rest of the world.</p>
+        <p data-l="fr">Depuis septembre 2026, je suis doctorant boursier à la <b>Graduate School of Management de l'Université d'État de Saint-Pétersbourg</b>. Ma maîtrise, obtenue avec la mention Excellent à l'Université d'État Baïkal, portait sur le management interculturel et le partenariat entre le Togo et la Russie.</p>
+        <p data-l="en">Since September 2026 I have been a scholarship-funded PhD student at <b>St. Petersburg State University's Graduate School of Management</b>. My master's, completed with honours (Excellent) at Baikal State University, focused on cross-cultural management and the Togo–Russia partnership.</p>
+        <div class="kw"><span data-l="fr">Comportement organisationnel</span><span data-l="en">Organisational behaviour</span><span>Leadership</span><span data-l="fr">Bien-être au travail</span><span data-l="en">Workplace well-being</span><span data-l="fr">Équipes hybrides</span><span data-l="en">Hybrid teams</span><span data-l="fr">Management interculturel</span><span data-l="en">Cross-cultural management</span></div>
       </div>
     </div>
   </section>
@@ -174,35 +196,64 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <article class="card">
           <span class="tag t1"><span data-l="fr">Thèse en cours · SPbU</span><span data-l="en">Ongoing PhD · SPbU</span></span>
           <h3>HRM Practices for the Maturation of African Multinational Enterprises</h3>
-          <p class="meta" data-l="fr">Une étude de la montée en gamme dans les chaînes de valeur et de la division internationale du travail. Quelles pratiques RH permettent aux multinationales africaines de passer des activités à faible valeur ajoutée aux fonctions plus stratégiques ?</p>
-          <p class="meta" data-l="en">A study of value chain upgrading and the international division of labour. Which HR practices help African multinationals move from low-value activities towards more strategic functions?</p>
+          <p class="meta" data-l="fr">Une étude de la montée en gamme dans les chaînes de valeur et de la division internationale du travail : quelles pratiques RH aident les multinationales africaines à passer à des fonctions plus stratégiques ?</p>
+          <p class="meta" data-l="en">A study of value chain upgrading and the international division of labour: which HR practices help African multinationals move towards more strategic functions?</p>
           <div class="kw"><span>HRM</span><span>African MNEs</span><span>Global value chains</span><span>Upgrading</span></div>
         </article>
         <article class="card">
-          <span class="tag t2"><span data-l="fr">Projet de recherche</span><span data-l="en">Research project</span></span>
-          <h3 data-l="fr">Collaboration humain-IA en contexte multiculturel</h3>
-          <h3 data-l="en">Human–AI collaboration in multicultural settings</h3>
-          <p class="meta" data-l="fr">Conception et adoption d'un assistant IA qui aide à la communication interculturelle au travail. Projet orienté vers le doctorat en sciences de l'administration – gestion internationale, avec des enquêtes prévues au Québec.</p>
-          <p class="meta" data-l="en">Designing an AI assistant for cross-cultural workplace communication, and studying how people adopt it. Developed for a doctorate in administrative sciences – international management, with fieldwork planned in Québec.</p>
-          <div class="kw"><span>AI adoption</span><span>Cross-cultural communication</span><span>Design science</span><span>Québec</span></div>
+          <span class="tag t2"><span data-l="fr">Axe de recherche</span><span data-l="en">Research focus</span></span>
+          <h3 data-l="fr">Leadership et bien-être en contexte hybride et multiculturel</h3>
+          <h3 data-l="en">Leadership and well-being in hybrid, multicultural work</h3>
+          <p class="meta" data-l="fr">Le rôle des pratiques de leadership dans le bien-être et la santé psychologique des employés qui travaillent en mode hybride, dans des équipes multiculturelles.</p>
+          <p class="meta" data-l="en">How leadership practices shape the well-being and psychological health of employees working in hybrid, multicultural teams.</p>
         </article>
+        <article class="card">
+          <span class="tag t3"><span data-l="fr">Maîtrise · 2026</span><span data-l="en">Master's · 2026</span></span>
+          <h3>Intercultural Management for Togo's Sustainable Development and Russian Partnership</h3>
+          <p class="meta" data-l="fr">Analyse interculturelle comparative Togo–Russie (Hofstede, Trompenaars, Hall, GLOBE), régression sur séries chronologiques 2014–2024 avec projections jusqu'en 2030, analyse SWOT. Sous la direction du Prof. Victor Y. Kuzevanov.</p>
+          <p class="meta" data-l="en">Comparative Togo–Russia cultural analysis (Hofstede, Trompenaars, Hall, GLOBE), time-series regression 2014–2024 with projections to 2030, SWOT analysis. Supervised by Prof. Victor Y. Kuzevanov.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="wrap sh reveal">
+      <h2><span class="num">03</span>Publications</h2>
+      <div>
+        <ol class="pubs">
+          <li>
+            <div class="when">2026 · <span data-l="fr">Chapitre d'ouvrage</span><span data-l="en">Book chapter</span> · Scopus</div>
+            <p><b>Assogba, S. M.</b>, Yakinambe, M., Adona, A. E., Kuzevanov, V. Y. &amp; Koroma, S. — <i>Ecological resources and environmental solutions for sustainable development in Togo and Sierra Leone: Challenges of innovative management in a multicultural and globalized African context.</i> In K. Ghazaryan, K. Trchounian &amp; A. Singh (eds.), <i>Biological Science and Innovation for Achieving the Sustainable Development Goals</i> (pp. 197–216). IGI Global.</p>
+            <a href="https://doi.org/10.4018/979-8-3373-1524-9.ch010" target="_blank" rel="noopener">DOI ↗</a>
+          </li>
+          <li>
+            <div class="when">2026 · <span data-l="fr">Article</span><span data-l="en">Journal article</span> · VAK</div>
+            <p><b>Assogba, S. M.</b>, Adona, A. E. &amp; Yakinambe, M. — <i>Environmental resource management and prospects for Russian-African partnership: Change management in Togo and Sierra Leone.</i> Vestnik IrGSHA, 2(133), 67–80.</p>
+            <a href="https://vestnik.irsau.ru/files/v133.pdf" target="_blank" rel="noopener">PDF ↗</a>
+          </li>
+          <li>
+            <div class="when">2025 · <span data-l="fr">Article</span><span data-l="en">Journal article</span> · Web of Science</div>
+            <p>Sizykh, M. M. &amp; <b>Assogba, S. M.</b> — <i>Russian-Togolese relations: Background, problems and prospects.</i> Международные отношения [International Relations], (1), 195–203.</p>
+            <a href="https://doi.org/10.7256/2454-0641.2025.1.72082" target="_blank" rel="noopener">DOI ↗</a>
+          </li>
+        </ol>
       </div>
     </div>
   </section>
 
   <section id="projects">
     <div class="wrap sh reveal">
-      <h2><span class="num">03</span><span data-l="fr">Projets</span><span data-l="en">Projects</span></h2>
+      <h2><span class="num">04</span><span data-l="fr">Projet</span><span data-l="en">Project</span></h2>
       <div>
         <article class="card">
           <span class="tag t3">Demo</span>
           <h3 data-l="fr">Assistant interculturel — démonstration</h3>
           <h3 data-l="en">Intercultural assistant — demo</h3>
-          <p class="meta" data-l="fr">Prototype interactif qui illustre le projet de recherche : un assistant qui aide à reformuler un message selon le contexte culturel de son destinataire.</p>
-          <p class="meta" data-l="en">An interactive prototype of the research project: an assistant that helps adapt a message to the cultural context of the person receiving it.</p>
+          <p class="meta" data-l="fr">Prototype interactif d'un assistant qui aide à adapter un message au contexte culturel de son destinataire.</p>
+          <p class="meta" data-l="en">An interactive prototype of an assistant that helps adapt a message to the cultural context of the person receiving it.</p>
           <div class="cta" style="margin-top:18px">
             <a class="btn" href="https://magloire1776.github.io/demo-assistant-interculturel/" target="_blank" rel="noopener"><span data-l="fr">Voir la démo</span><span data-l="en">View demo</span> ↗</a>
-            <a class="btn" href="https://github.com/magloire1776/demo-assistant-interculturel" target="_blank" rel="noopener"><span data-l="fr">Code source</span><span data-l="en">Source code</span> ↗</a>
           </div>
         </article>
       </div>
@@ -211,37 +262,60 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
   <section id="path">
     <div class="wrap sh reveal">
-      <h2><span class="num">04</span><span data-l="fr">Parcours</span><span data-l="en">Education</span></h2>
+      <h2><span class="num">05</span><span data-l="fr">Parcours</span><span data-l="en">Background</span></h2>
       <div>
+        <h3 class="sub" data-l="fr">Formation</h3><h3 class="sub" data-l="en">Education</h3>
         <ol class="timeline">
           <li>
             <div class="when"><span data-l="fr">Depuis sept. 2026</span><span data-l="en">Since Sept. 2026</span></div>
-            <h3 data-l="fr">Doctorat en management</h3><h3 data-l="en">PhD in Management</h3>
+            <h3 data-l="fr">Doctorat (PhD) en management</h3><h3 data-l="en">PhD in Management</h3>
             <div class="where"><span data-l="fr">Université d'État de Saint-Pétersbourg — Graduate School of Management</span><span data-l="en">St. Petersburg State University — Graduate School of Management</span></div>
           </li>
           <li>
-            <div class="when">2026</div>
+            <div class="when">2026 · <span data-l="fr">Mention Excellent</span><span data-l="en">With honours (Excellent)</span></div>
             <h3 data-l="fr">Maîtrise de recherche en management international</h3><h3 data-l="en">Research Master's in International Management</h3>
-            <div class="where"><span data-l="fr">Université d'État Baïkal, Irkoutsk</span><span data-l="en">Baikal State University, Irkutsk</span></div>
+            <div class="where"><span data-l="fr">Université d'État Baïkal, Irkoutsk, Russie</span><span data-l="en">Baikal State University, Irkutsk, Russia</span></div>
           </li>
           <li>
-            <div class="when"><span data-l="fr">Licence</span><span data-l="en">Bachelor's</span></div>
-            <h3 data-l="fr">Comptabilité, contrôle et audit</h3><h3 data-l="en">Accounting, Control and Audit</h3>
+            <div class="when">2023</div>
+            <h3 data-l="fr">Licence en comptabilité, contrôle et audit</h3><h3 data-l="en">Bachelor's in Accounting, Control and Audit</h3>
             <div class="where"><span data-l="fr">Université de Lomé, Togo</span><span data-l="en">University of Lomé, Togo</span></div>
           </li>
+          <li>
+            <div class="when">2019</div>
+            <h3 data-l="fr">Baccalauréat série G2 (techniques quantitatives de gestion)</h3><h3 data-l="en">Baccalaureate, G2 series (quantitative management techniques)</h3>
+            <div class="where">ITSCJ-AT, Togo</div>
+          </li>
         </ol>
+
+        <h3 class="sub" data-l="fr">Bourses et distinctions</h3><h3 class="sub" data-l="en">Scholarships and awards</h3>
+        <ul class="plain">
+          <li><span class="yr">2026</span><span data-l="fr">Bourse d'excellence du gouvernement de la Fédération de Russie, cycle doctoral</span><span data-l="en">Russian Government Excellence Scholarship, doctoral studies</span></li>
+          <li><span class="yr">2026</span><span data-l="fr">Diplôme de maîtrise avec mention « Excellent » (diplôme rouge)</span><span data-l="en">Master's degree with honours ("red diploma")</span></li>
+          <li><span class="yr">2023</span><span data-l="fr">Bourse d'excellence du gouvernement de la Fédération de Russie, cycle de maîtrise</span><span data-l="en">Russian Government Excellence Scholarship, master's studies</span></li>
+        </ul>
+
+        <h3 class="sub" data-l="fr">Expérience</h3><h3 class="sub" data-l="en">Experience</h3>
+        <ul class="plain">
+          <li><span class="yr">2025</span><span data-l="fr">Camp d'été international sur les ODD 14 et 15, « Sustainable Baikal », île d'Olkhon (INRTU)</span><span data-l="en">International summer camp on SDGs 14 &amp; 15, "Sustainable Baikal", Olkhon Island (INRTU)</span></li>
+          <li><span class="yr">2024–26</span><span data-l="fr">Caissier et conseiller clientèle en russe (emploi étudiant), Irkoutsk</span><span data-l="en">Cashier and customer adviser in Russian (student job), Irkutsk</span></li>
+          <li><span class="yr">2022–23</span><span data-l="fr">Stagiaire administratif, Direction des affaires académiques et de la scolarité, Université de Lomé</span><span data-l="en">Administrative intern, Academic Affairs Office, University of Lomé</span></li>
+        </ul>
+
+        <h3 class="sub" data-l="fr">Compétences</h3><h3 class="sub" data-l="en">Skills</h3>
+        <div class="kw"><span data-l="fr">Analyse quantitative et régression</span><span data-l="en">Quantitative analysis &amp; regression</span><span data-l="fr">Entretiens qualitatifs</span><span data-l="en">Qualitative interviews</span><span data-l="fr">Revue systématique</span><span data-l="en">Systematic review</span><span>Zotero</span><span>EndNote</span><span data-l="fr">Excel avancé</span><span data-l="en">Advanced Excel</span><span>Word · PowerPoint</span></div>
       </div>
     </div>
   </section>
 
   <section id="languages">
     <div class="wrap sh reveal">
-      <h2><span class="num">05</span><span data-l="fr">Langues</span><span data-l="en">Languages</span></h2>
+      <h2><span class="num">06</span><span data-l="fr">Langues</span><span data-l="en">Languages</span></h2>
       <div class="grid2">
-        <div class="lang"><b><span data-l="fr">Français</span><span data-l="en">French</span></b><span data-l="fr">Langue maternelle</span><span data-l="en">Native</span><div class="bar"><i style="width:100%"></i></div></div>
-        <div class="lang"><b><span data-l="fr">Éwé</span><span data-l="en">Ewe</span></b><span data-l="fr">Langue maternelle</span><span data-l="en">Native</span><div class="bar"><i style="width:100%"></i></div></div>
-        <div class="lang"><b><span data-l="fr">Anglais</span><span data-l="en">English</span></b><span data-l="fr">Courant</span><span data-l="en">Fluent</span><div class="bar"><i style="width:82%"></i></div></div>
-        <div class="lang"><b><span data-l="fr">Russe</span><span data-l="en">Russian</span></b><span data-l="fr">Courant</span><span data-l="en">Fluent</span><div class="bar"><i style="width:78%"></i></div></div>
+        <div class="lang"><span class="flag fi fi-fr"></span><b><span data-l="fr">Français</span><span data-l="en">French</span></b><span data-l="fr">Langue maternelle</span><span data-l="en">Native</span><div class="bar"><i style="width:100%"></i></div></div>
+        <div class="lang"><span class="flag fi fi-tg"></span><b><span data-l="fr">Éwé</span><span data-l="en">Ewe</span></b><span data-l="fr">Langue maternelle</span><span data-l="en">Native</span><div class="bar"><i style="width:100%"></i></div></div>
+        <div class="lang"><span class="flag fi fi-gb"></span><b><span data-l="fr">Anglais</span><span data-l="en">English</span></b><span data-l="fr">Intermédiaire avancé (B2)</span><span data-l="en">Upper intermediate (B2)</span><div class="bar"><i style="width:75%"></i></div></div>
+        <div class="lang"><span class="flag fi fi-ru"></span><b><span data-l="fr">Russe</span><span data-l="en">Russian</span></b><span data-l="fr">Intermédiaire (B1/B2)</span><span data-l="en">Intermediate (B1/B2)</span><div class="bar"><i style="width:62%"></i></div></div>
       </div>
     </div>
   </section>
@@ -250,11 +324,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="wrap reveal">
       <h2 data-l="fr">Discutons recherche, collaboration ou projets.</h2>
       <h2 data-l="en">Let's talk research, collaboration or projects.</h2>
-      <p data-l="fr">Ouvert aux échanges avec des chercheurs, des directeurs de thèse et des organisations qui travaillent sur l'Afrique, les RH ou l'IA.</p>
-      <p data-l="en">Open to conversations with researchers, supervisors and organisations working on Africa, HR or AI.</p>
-      <div class="cta">
-        <!-- Ajoute ton e-mail ici : <a class="btn pri" href="mailto:ton.adresse@exemple.com">E-mail</a> -->
-        <a class="btn pri" href="https://github.com/magloire1776" target="_blank" rel="noopener">GitHub ↗</a>
+      <p data-l="fr">Ouvert aux échanges avec des chercheurs, des directeurs de thèse et des organisations qui travaillent sur l'Afrique, les RH ou le management interculturel.</p>
+      <p data-l="en">Open to conversations with researchers, supervisors and organisations working on Africa, HR or cross-cultural management.</p>
+      <div class="contacts">
+        <a class="ct" href="mailto:magloirea479@gmail.com"><span class="ic">✉</span><span><small data-l="fr">Courriel</small><small data-l="en">Email</small>magloirea479@gmail.com</span></a>
+        <a class="ct" href="tel:+79999230617"><span class="ic">☎</span><span><small data-l="fr">Téléphone</small><small data-l="en">Phone</small>+7 999 923 06 17</span></a>
+        <a class="ct" href="https://orcid.org/0009-0009-3825-8836" target="_blank" rel="noopener"><span class="ic orcid">iD</span><span><small>ORCID</small>0009-0009-3825-8836</span></a>
+        <div class="ct"><span class="ic">📍</span><span><small data-l="fr">Adresse</small><small data-l="en">Location</small><span data-l="fr">Peterhof, Saint-Pétersbourg, Russie</span><span data-l="en">Peterhof, Saint Petersburg, Russia</span></span></div>
       </div>
     </div>
   </section>
@@ -262,7 +338,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Magloire Assogba</span>
+    <span>© <span id="yr">2026</span> Sèmèvo Magloire Assogba</span>
     <span>Saint-Pétersbourg · Lomé</span>
   </div>
 </footer>
